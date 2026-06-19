@@ -7,7 +7,7 @@ Esse método gerava perda de dados, impossibilidade de reverter erros com segura
 e conflitos massivos quando mais de uma pessoa trabalhava no mesmo projeto. Para resolver esse problema,
 surgiu as primeiras ferramentas automatizadas.
 
-Desemvolvimento
+Desenvolvimento
 1. A Era Local: SCCS e RCS (Anos 1970 - 1980)
 O controle de versão automatizado começou formalmente em 1972 com o SCCS (Source Code Control System),
 desenvolvido por Marc Rochkind na Bell Labs. Ele funcionava de forma estritamente local e impunha um sistema de travas:
