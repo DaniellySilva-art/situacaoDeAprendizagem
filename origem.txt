@@ -1,1 +1,35 @@
 Origem do versionamento
+Introdução
+O Versionamento foi criado a partir da necessidade de rastrear e modificar  arquivos digitai.
+No começo da computação, os programadores gerenciavam o código manualmente através de cópias físicas
+de cartões perfurados ou duplicando arquivos com nomes confusos.
+Esse método gerava perda de dados, impossibilidade de reverter erros com segurança e
+e conflitos massivos quando mais de uma pessoa trabalhava no mesmo projeto. Para resolver esse problema,
+surgiu as primeiras ferramentas automatizadas.
+
+Desemvolvimento
+1. A Era Local: SCCS e RCS (Anos 1970 - 1980)
+O controle de versão automatizado começou formalmente em 1972 com o SCCS (Source Code Control System),
+desenvolvido por Marc Rochkind na Bell Labs. Ele funcionava de forma estritamente local e impunha um sistema de travas:
+: se um programador editava um arquivo, ninguém mais podia tocá-lo. Na década de 1980,
+o RCS (Revision Control System) melhorou o processo ao otimizar o armazenamento através de deltas
+(guardando apenas o que mudava entre as versões), mas o gerenciamento continuava limitado a uma única máquina.
+
+2. A Era Centralizada: CVS e SVN (Anos 1990 - 2000)
+A necessidade de conectar desenvolvedores geograficamente distantes impulsionou o surgimento dos sistemas centralizados em rede.
+O CVS (Concurrent Versions System), lançado em 1990, permitiu que múltiplos programadores alterassem o mesmo código
+simultaneamente em um servidor central. Em 2000, surgiu o Subversion (SVN), corrigindo falhas graves do CVS ao introduzir commits atômicos
+(onde o envio de vários arquivos ou falha por completo ou funciona por completo) e suporte eficiente para renomear pastas e arquivos.
+
+3. A Era Distribuída: Git e Mercurial (2005 - Presente)
+O colapso do modelo centralizado ocorreu devido à dependência total de uma única conexão com o servidor e à lentidão para criar ramificações (branches).
+Em 2005, Linus Torvalds criou o Git para gerenciar o desenvolvimento do Kernel do Linux.
+Git estabeleceu o modelo distribuído: cada desenvolvedor possui um clone completo de todo o histórico do projeto em sua própria máquina.
+Isso tornou as operações instantâneas, eliminou a necessidade de conexão constante com a internet
+e transformou a ramificação de código em um processo simples e seguro.
+
+Conclusão
+O versionamento evoluiu de um processo inteiramente manual e propenso a falhas para uma infraestrutura distribuída global, ágil e altamente colaborativa.
+O surgimento de plataformas como o GitHub e o GitLab consolidou o Git não apenas como uma ferramenta técnica,
+mas como a base da cultura DevOps e do desenvolvimento de software moderno. Hoje, o controle de versão é um requisito
+indispensável para garantir a segurança, a auditoria e a escalabilidade de qualquer projeto tecnológico.
